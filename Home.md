@@ -10,6 +10,7 @@ Welcome to the Apache TacticalMesh Wiki! This wiki provides comprehensive docume
 - [Security](Security)
 - [API Reference](API-Reference)
 - [FAQ](FAQ)
+- [Mesh Routing](Mesh-Routing)
 
 ## About
 
