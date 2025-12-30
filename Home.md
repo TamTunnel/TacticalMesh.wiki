@@ -1,7 +1,7 @@
-Welcome to the Apache-TacticalMesh wiki!
-# Apache TacticalMesh Wiki
+Welcome to the TacticalMesh wiki!
+# TacticalMesh Wiki
 
-Welcome to the Apache TacticalMesh Wiki! This wiki provides comprehensive documentation for the tactical edge networking platform.
+Welcome to the TacticalMesh Wiki! This wiki provides comprehensive documentation for the tactical edge networking platform.
 
 ## Quick Links
 
@@ -14,4 +14,4 @@ Welcome to the Apache TacticalMesh Wiki! This wiki provides comprehensive docume
 
 ## About
 
-Apache TacticalMesh is an open-source, decentralized mesh networking platform that enables resilient command-and-control communications for tactical environments.
+TacticalMesh is an open-source, decentralized mesh networking platform that enables resilient command-and-control communications for tactical environments.
