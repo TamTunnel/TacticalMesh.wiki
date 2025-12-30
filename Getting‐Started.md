@@ -8,8 +8,8 @@
 ## Quick Start with Docker
 
 ```bash
-git clone https://github.com/TamTunnel/Apache-TacticalMesh.git
-cd Apache-TacticalMesh
+git clone https://github.com/TamTunnel/TacticalMesh.git
+cd TacticalMesh
 docker-compose up -d
 ```
 
