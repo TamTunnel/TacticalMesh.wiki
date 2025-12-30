@@ -2,11 +2,11 @@
 
 ## General
 
-**What is Apache TacticalMesh?**
+**What is TacticalMesh?**
 An open-source tactical edge networking platform for resilient C2 communications.
 
 **Is this software classified?**
-No. Apache TacticalMesh is unclassified, open-source software under Apache 2.0 license.
+No. TacticalMesh is unclassified, open-source software under Apache 2.0 license.
 
 **Is this ITAR/EAR controlled?**
 Users must make their own export control determination. See compliance documentation.
