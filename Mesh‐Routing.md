@@ -2,7 +2,7 @@
 
 ## Overview
 
-Apache TacticalMesh implements Level 2 Multi-Hop Smart Routing, enabling nodes to relay heartbeats and commands through mesh peers when direct controller connectivity is lost.
+TacticalMesh implements Level 2 Multi-Hop Smart Routing, enabling nodes to relay heartbeats and commands through mesh peers when direct controller connectivity is lost.
 
 ## How It Works
 
