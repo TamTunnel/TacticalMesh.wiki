@@ -2,7 +2,7 @@
 
 ## System Overview
 
-Apache TacticalMesh uses a hub-and-spoke architecture with these components:
+TacticalMesh uses a hub-and-spoke architecture with these components:
 
 ### Mesh Controller (Backend)
 - **Technology**: Python/FastAPI
