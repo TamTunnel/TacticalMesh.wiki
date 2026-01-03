@@ -1,4 +1,5 @@
 Welcome to the TacticalMesh wiki!
+
 # TacticalMesh Wiki
 
 Welcome to the TacticalMesh Wiki! This wiki provides comprehensive documentation for the tactical edge networking platform.
@@ -11,6 +12,7 @@ Welcome to the TacticalMesh Wiki! This wiki provides comprehensive documentation
 - [API Reference](API-Reference)
 - [FAQ](FAQ)
 - [Mesh Routing](Mesh-Routing)
+- [Live Demo](Live-Demo)
 
 ## About
 
